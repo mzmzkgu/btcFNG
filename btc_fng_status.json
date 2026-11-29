@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-11-28T09:15:05.355722",
-  "date": "2026-11-28",
+  "updated_at": "2026-11-29T09:15:05.515177",
+  "date": "2026-11-29",
   "fng": {
-    "value": 10,
+    "value": 11,
     "status": "Extreme Fear"
   },
-  "mdd_pct": 54.26,
+  "mdd_pct": 54.66,
   "ath_krw": 177854395,
-  "current_price_krw": 81348000,
+  "current_price_krw": 80644000,
   "avg_price_krw": 108027228,
-  "unrealized_pct": -24.7,
+  "unrealized_pct": -25.35,
   "parts_used": 60,
   "division": 60,
   "realized_profit_krw": 10475,
   "total_invested_krw": 329991.28625000006,
-  "cumulative_profit_krw": -38423,
-  "cumulative_profit_pct": -11.64,
+  "cumulative_profit_krw": -39714,
+  "cumulative_profit_pct": -12.03,
   "action_taken": false,
   "action_message": "관망"
 }
